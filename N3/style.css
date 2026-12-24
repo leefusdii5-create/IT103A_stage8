@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Alegreya Sans', Arial, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  color: #2c2420;
+  background-color: #fbf6ef;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  padding: 0.75rem 1rem;
+  border-bottom: 3px solid #a8361d;
+  background-color: #fbf6ef;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #8f2d17;
+}
+
+nav ul {
+  margin: 0.25rem 0 0;
+}
+
+nav a {
+  font-weight: 700;
+  color: #8f2d17;
+}
+
+.call-button {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 10;
+  padding: 0.75rem 1.25rem;
+  border-radius: 2rem;
+  font-weight: 700;
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #a8361d;
+}
+
+main {
+  width: 90%;
+  margin: 0 auto;
+}
+
+h1,
+h2 {
+  color: #8f2d17;
+}
+
+.menu-item {
+  position: relative;
+  margin: 0 0 1rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid #e0cfbf;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.menu-item h3 {
+  padding-right: 5.5rem;
+  margin: 0 0 0.5rem;
+  color: #8f2d17;
+}
+
+.new-tag {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  margin: 0;
+  padding: 0.125rem 0.625rem;
+  border-radius: 1rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: #ffffff;
+  background-color: #2f6b3a;
+}
+
+.price {
+  font-weight: 700;
+}
+
+footer {
+  padding: 1rem 1rem 5rem;
+  border-top: 1px solid #e0cfbf;
+  color: #5a4e46;
+}
